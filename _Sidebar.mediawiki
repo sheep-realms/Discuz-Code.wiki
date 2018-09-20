@@ -1,7 +1,5 @@
-[[Home|首页]]
-
+[[Home|首页]]<br />
 [[Mainpage|代码清单]]
 <hr />
-[[Help|帮助]]
-
+[[Help|帮助]]<br />
 [[Upload Log|更新日志]]
