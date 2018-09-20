@@ -1,3 +1,5 @@
+'''进度条(代码称呼:process)'''是一项取自萌娘百科的Discuz!自定义代码。
+
 ==使用方法==
 <nowiki>[process=前景色,背景色]百分比(不包含"%")[/process]</nowiki>
 
