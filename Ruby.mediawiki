@@ -1,3 +1,5 @@
+'''注音(代码称呼:ruby)'''是一项Discuz!自定义代码。
+
 ==使用方法==
 <nowiki>[ruby=读作]写作[/ruby]</nowiki>
 
