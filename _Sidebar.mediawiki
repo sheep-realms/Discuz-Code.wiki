@@ -1,3 +1,5 @@
 [[Home|首页]]
 
 [[Mainpage|代码清单]]
+<hr />
+[[Help|帮助]]
