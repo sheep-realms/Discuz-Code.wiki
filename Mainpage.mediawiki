@@ -1,1 +1,2 @@
-[[InfoBox]]
+[[Hm]] - 黑幕
+[[InfoBox]] - 信息框
