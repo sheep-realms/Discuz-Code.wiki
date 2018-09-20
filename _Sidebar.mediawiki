@@ -1,6 +1,5 @@
-*SEARCH
-*navigation
-**Home|首页
-**Mainpage|代码清单
-**Help|帮助
-**Upload Log|更新日志
+*[[Home|首页]]
+*[[Mainpage|代码清单]]
+----
+*[[Help|帮助]]
+*[[Upload Log|更新日志]]
