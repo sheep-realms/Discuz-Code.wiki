@@ -3,3 +3,5 @@
 [[Mainpage|代码清单]]
 <hr />
 [[Help|帮助]]
+
+[[Upload Log|更新日志]]
