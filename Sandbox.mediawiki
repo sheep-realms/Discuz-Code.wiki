@@ -1,3 +1,15 @@
-{-
-|　｜　
-}
+{| class="mw-collapsible wikitable"
+!colspan="3"|基本的wikitext字體语法
+|-
+! 
+! 输入文字
+! 预览
+|-
+| 斜体
+| <nowiki>''斜体''</nowiki>
+| ''斜体''
+|-
+| 粗体
+| <nowiki>'''粗体'''</nowiki>
+| '''粗体'''
+|}
