@@ -1,4 +1,4 @@
-{| class="mw-collapsible wikitable"
+{|
 !colspan="3"|基本的wikitext字體语法
 |-
 ! 
