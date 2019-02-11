@@ -2,4 +2,4 @@
 *[[Mainpage|代码清单]]
 ----
 *[[Help|帮助]]
-*[[Upload Log|更新日志]]
+*[[Update Log|更新日志]]
